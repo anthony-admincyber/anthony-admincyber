@@ -28,7 +28,8 @@ Mon objectif est de combiner mon expérience professionnelle, mon sens de la rig
   * Path Security Analyst : **SOC Level 1**
   * Path Penetration Tester : **Junior Penetration Tester**, **Web Fundamentals**
 
-<img width="1390" height="797" alt="image" src="https://github.com/user-attachments/assets/88f56ccd-c081-45a1-8506-2c7605d8e8e4" />
+<img width="458" height="294" alt="image" src="https://github.com/user-attachments/assets/a27d9ca3-365d-474a-b579-d46f3fefa2ae" />
+
 
 
 * 🌐 **Cisco Networking Academy**
