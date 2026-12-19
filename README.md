@@ -18,12 +18,12 @@ Mon objectif est de mettre à profit mon expérience professionnelle, mon sens d
 
 ## 🏥 Stage professionnel – Février 2027
 
-**Centre Hospitalier Nord Ardennes (CHNA)**  
+**Centre Hospitalier Intercommunal Nord Ardennes (CHINA)**  
 📍 Charleville-Mézières – Ardennes  
 📅 Février – avril 2027  
 ⏱️ **350 heures**
 
-Dans le cadre de ma formation RNCP Niveau 6 – Administrateur d'Infrastructures Sécurisées (AIS), je réaliserai un stage professionnel de 350 heures au sein du Centre Hospitalier Nord Ardennes.
+Dans le cadre de ma formation RNCP Niveau 6 – Administrateur d'Infrastructures Sécurisées (AIS), je réaliserai un stage professionnel de 350 heures au sein du Centre Hospitalier Intercommunal Nord Ardennes.
 
 Cette immersion en environnement hospitalier me permettra de mettre en pratique mes compétences techniques et de développer mon expérience opérationnelle dans les domaines suivants :
 
