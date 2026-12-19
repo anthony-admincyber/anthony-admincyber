@@ -1,127 +1,124 @@
 # 👋 Bonjour, je m'appelle Anthony ROBERT
 
+🎯 **Administrateur Systèmes, Réseaux & Cybersécurité** | En formation RNCP Niveau 6 – Administrateur d'Infrastructures Sécurisées (AIS)
 
-🎯 **Administrateur Systèmes, Réseaux & Cybersécurité** | En formation RNCP Niveau 6
+🛡️ **Spécialisation :** Blue Team | Sécurité des infrastructures | Sécurité opérationnelle | SOC
 
-🛡️ **Spécialisation :** Blue Team | Sécurité des Infrastructures | Sécurité Opérationnelle (SOC)
-
-📍 **Grand Est, France** — Mobile : Metz | Nancy | Reims
-
----
-
-## 👤 Profil & Parcours
-
-Fort d'une expérience de près de 20 ans dans des environnements professionnels à forts enjeux, impliquant rigueur, gestion des risques, respect de procédures et réactivité face aux situations sensibles, je me réoriente aujourd'hui vers l'**administration des infrastructures sécurisées et la cybersécurité défensive**.
-
-Dans le cadre de ma formation **RNCP Niveau 6**, je développe des compétences techniques concrètes en administration des systèmes et réseaux, virtualisation, supervision, sécurisation des infrastructures et analyse des événements de sécurité.
-
-Mon objectif est de combiner mon expérience professionnelle, mon sens de la rigueur et mes nouvelles compétences techniques afin de contribuer à la **protection, à la supervision et à la sécurisation des systèmes d'information**.
+📍 **Grand Est, France** — Charleville-Mézières | Metz | Nancy | Reims
 
 ---
+
+## 👨‍💻 Profil & Parcours
+
+Fort d'une expérience professionnelle de près de 20 ans dans des environnements à forts enjeux, impliquant rigueur, gestion des risques, respect des procédures et réactivité face aux situations sensibles, je réoriente aujourd'hui mon parcours vers l'administration des infrastructures sécurisées et la cybersécurité défensive.
+
+Dans le cadre de ma formation **RNCP Niveau 6 – Administrateur d'Infrastructures Sécurisées (AIS)**, je développe des compétences techniques en administration systèmes et réseaux, virtualisation, supervision, sécurisation des infrastructures et analyse des événements de sécurité.
+
+Mon objectif est de mettre à profit mon expérience professionnelle, mon sens de la rigueur et mes compétences techniques pour contribuer à la protection, à la supervision et à la sécurisation des systèmes d'information.
+
+## 🏥 Stage professionnel – Février 2027
+
+**Centre Hospitalier Nord Ardennes (CHNA)**  
+📍 Charleville-Mézières – Ardennes  
+📅 Février – avril 2027  
+⏱️ **350 heures**
+
+Dans le cadre de ma formation RNCP Niveau 6 – Administrateur d'Infrastructures Sécurisées (AIS), je réaliserai un stage professionnel de 350 heures au sein du Centre Hospitalier Nord Ardennes.
+
+Cette immersion en environnement hospitalier me permettra de mettre en pratique mes compétences techniques et de développer mon expérience opérationnelle dans les domaines suivants :
+
+- Administration des systèmes et des infrastructures.
+- Gestion des environnements Windows Server et Active Directory.
+- Virtualisation et administration des environnements serveurs.
+- Supervision et surveillance des infrastructures.
+- Découverte et mise en œuvre de solutions de détection et de centralisation des événements de sécurité (SIEM).
+
+**Objectif :** développer une expérience concrète de l'administration et de la sécurisation d'un système d'information hospitalier, dans un environnement exigeant en matière de disponibilité, de continuité et de sécurité.
 
 ## 🏆 Certifications & Points forts
 
-* 🥇 **TryHackMe : Top 1 % mondial**
-
-  * Profesional Certificate : **Pre Security (SEC0)**
-  * Path Basics/ Cyber Security Foundations : **Pre Security**, **Cyber Security 101**
-  * Path Security Analyst : **SOC Level 1**
-  * Path Penetration Tester : **Junior Penetration Tester**, **Web Fundamentals**
-
-<img width="458" height="294" alt="image" src="https://github.com/user-attachments/assets/a27d9ca3-365d-474a-b579-d46f3fefa2ae" />
+🥇 **TryHackMe : Top 1 % mondial**
+<img width="460" height="310" alt="image" src="https://github.com/user-attachments/assets/b01d444b-750d-41d3-a4f6-9cf7d8be497f" />
+<img width="1497" height="1118" alt="image" src="https://github.com/user-attachments/assets/3e7d4f32-ae10-4588-ba4b-47f79b670de3" />
 
 
 
-* 🌐 **Cisco Networking Academy**
+### Certifications et parcours techniques
 
-  * Network Technician Path
+- Professional Certificate : Pre Security (SEC0)
+- Path Basics / Cyber Security Foundations : Pre Security, Cyber Security 101
+- Path Security Analyst : SOC Level 1
+- Path Penetration Tester : Junior Penetration Tester, Web Fundamentals
+- Cisco Networking Academy : Network Technician
+- Google IT Support & Cybersecurity
 
-* 🎓 **Google / Coursera**
+### Domaines de progression
 
-  * Google Cybersecurity Professional Certificate
-  * Google IT Support Professional Certificate
+- Détection et analyse des menaces.
+- Investigation et analyse de journaux.
+- Sécurité Active Directory.
+- Réponse aux incidents.
+- Sécurisation des infrastructures.
+- Gouvernance et gestion des risques.
 
-* ☁️ **Certification en préparation**
+## 🛠️ Compétences techniques
 
-  * AWS Certified Solutions Architect – Associate
+| Domaine | Technologies et compétences |
+|---|---|
+| Systèmes | Windows Server, Windows 11, Linux |
+| Annuaire | Active Directory, DNS, GPO, AGDLP |
+| Réseaux | TCP/IP, DNS, DHCP, VLAN |
+| Virtualisation | Hyper-V |
+| Stockage | TrueNAS, iSCSI, NFS, SMB |
+| Supervision | Centreon |
+| Sauvegarde | Veeam |
+| Cybersécurité | SIEM, Wazuh, analyse de logs, détection |
+| Cloud | AWS – fondamentaux |
+| Gouvernance | ISO 27001, gestion des risques |
 
----
+## 🚀 Projets techniques
 
-## 🛠️ Compétences & Technologies
+### LOGIFLEX – Déploiement d'une infrastructure PME
 
-### 💻 Infrastructures & Systèmes
+Projet fil rouge de formation : conception, déploiement et sécurisation d'une infrastructure informatique complète.
 
-* **Systèmes :** Windows Server, Linux (Ubuntu, Kali)
-* **Administration :** Active Directory, DNS, DHCP, GPO
-* **Sécurité :** Durcissement des systèmes et des infrastructures
-* **Virtualisation :** VMware Workstation, Hyper-V
-* **Cloud :** Amazon Web Services (AWS)
+**Environnement technique :**
+- Windows Server 2025 et Active Directory.
+- Contrôleurs de domaine et DNS.
+- Hyper-V et virtualisation.
+- TrueNAS et stockage réseau.
+- Linux et serveur SQL.
+- Centreon pour la supervision.
+- Veeam pour la sauvegarde.
+- Organisation des droits et sécurisation des accès.
 
-### 🌐 Réseaux
+🔗 [Consulter le projet LOGIFLEX sur GitHub](https://github.com/anthony-admincyber/PME-Infrastructure-Deployment)
 
-* TCP/IP
-* DNS & DHCP
-* VLAN
-* VPN
-* Routage et segmentation réseau
-* Cisco Packet Tracer
+## 🎯 Environnement d'apprentissage – TryHackMe
 
-### 🛡️ Cybersécurité & Blue Team
+La plateforme TryHackMe constitue un axe important de ma progression technique.
 
-* **SOC & supervision :** Analyse des événements et des alertes de sécurité
-* **SIEM :** Splunk, ELK Stack
-* **Analyse réseau :** Wireshark, TcpDump
-* **Sécurité offensive & diagnostic :** Nmap, Burp Suite
-* **Réponse aux incidents :** Identification, investigation et analyse des incidents de sécurité
+**Classement : Top 1 % mondial**
 
-### ⚙️ Automatisation
+Travaux pratiques et apprentissages autour de plusieurs domaines :
 
-* Bash
-* Python *(en cours d'apprentissage)*
+- SOC Operations.
+- SIEM et analyse de logs.
+- Threat Detection & Analysis.
+- Active Directory Security.
+- Incident Response.
+- Network Security.
+- Web Security et fondamentaux du Pentest.
 
----
+🔗 [Mon profil TryHackMe – Darksaber87](https://tryhackme.com/p/Darksaber87)
 
-## 🚀 Projet principal — Infrastructure Sécurisée & Virtualisation
+## 🌐 Retrouvez-moi
 
-**🛠️ Lab Infrastructure Systèmes, Réseaux & Sécurité — En cours**
-
-Je réalise actuellement un projet pratique visant à concevoir, déployer et documenter une infrastructure de PME sécurisée et virtualisée.
-
-* **🏗️ Technologies et services du lab**
-* **⚙️ Virtualisation avec Hyper-V**
-* **🏢 Active Directory et services de domaine**
-* **🔐 DNS, stratégies de groupe (GPO) et sécurisation de l'environnement**
-* **🐧 Serveurs Linux**
-* **🗄️ SQL Server sur Linux intégré à Active Directory**
-* **📊 Supervision avec Centreon**
-* **💾 Stratégie de sauvegarde avec Veeam Backup & Replication**
-* **🛡️ Sécurisation et durcissement des systèmes et infrastructures**
-
-🎯 **Objectif du projet :** développer et démontrer des compétences concrètes en administration des systèmes et réseaux, virtualisation, supervision, sauvegarde et sécurisation d'une infrastructure d'entreprise.
-
-📂 **Le projet est documenté étape par étape sur GitHub**, avec les configurations mises en œuvre, les choix techniques réalisés et les captures des différentes phases de déploiement.
-
----
-
-## 🎯 Objectif professionnel
-
-Je recherche un **stage de 350 heures à partir de février 2027** afin de valider ma formation **RNCP Niveau 6**.
-
-🎯 **Postes recherchés :**
-
-* Administrateur Systèmes & Réseaux Junior
-* Administrateur d'Infrastructures Sécurisées Junior
-* Technicien Systèmes & Réseaux
-* Analyste SOC Junior / Blue Team
-
-Mon objectif est d'intégrer une équipe informatique afin de mettre en pratique mes compétences, continuer à apprendre au contact de professionnels et participer concrètement à la sécurisation et au maintien en conditions opérationnelles des infrastructures.
+- 💻 [GitHub](https://github.com/anthony-admincyber)
+- 🛡️ [TryHackMe](https://tryhackme.com/p/Darksaber87)
+- 💼 [LinkedIn](https://www.linkedin.com/in/anthony-robert-ar/)
+- 🏅 [Credly](https://www.credly.com/users/anthony-robert.2c5314e9)
 
 ---
 
-## 🤝 Me contacter
-
-* 💼 LinkedIn : [Anthony ROBERT](https://www.linkedin.com/in/anthony-robert-ar)
-
----
-
-⭐ **N'hésitez pas à consulter mes projets GitHub pour suivre ma progression et découvrir mes réalisations techniques.**
+*Apprendre, pratiquer, comprendre et sécuriser : une progression continue vers les métiers de l'administration des infrastructures et de la cybersécurité défensive.*
