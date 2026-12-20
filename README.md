@@ -41,7 +41,8 @@ Cette immersion en environnement hospitalier me permettra de mettre en pratique 
 <br>
 <img width="520" height="333" alt="image" src="https://github.com/user-attachments/assets/8d1a6236-b691-431f-a5af-944bdf8beba3" />
 <br>
-<img width="1497" height="1118" alt="image" src="https://github.com/user-attachments/assets/3e7d4f32-ae10-4588-ba4b-47f79b670de3" />
+<img width="1511" height="1067" alt="image" src="https://github.com/user-attachments/assets/cce97925-8f5b-47da-82b7-156f03667b09" />
+
 
 
 
